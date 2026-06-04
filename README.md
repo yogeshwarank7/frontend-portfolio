@@ -96,7 +96,7 @@ npm run build
 
 ## 🌐 Live Demo
 
-🔗 [View Portfolio](https://your-portfolio-link.netlify.app) *(update with your deployed URL)*
+🔗 [View Portfolio](https://yogesh-portfolio-main.vercel.app/) 
 
 ---
 
